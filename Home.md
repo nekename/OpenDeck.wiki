@@ -1,1 +1,1 @@
-Welcome to the OpenDeck wiki!
+[[Plugin compatibility]]
