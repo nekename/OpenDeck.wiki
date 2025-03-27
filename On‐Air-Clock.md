@@ -1,4 +1,4 @@
-# On Air Clock by Mark Herrmann -
+# On Air Clock by Mark Herrmann
 **Version 1.2.1**
 
 _Support Email: (From Elgato Marketplace) - hello@mgte.de_
