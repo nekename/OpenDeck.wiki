@@ -1,10 +1,13 @@
-# On Air Clock by Mark Herrmann
-### Version 1.2.1
+# On Air Clock by Mark Herrmann -
+**Version 1.2.1**
+
 _Support Email: (From Elgato Marketplace) - hello@mgte.de_
 
 _Github Readme:_ https://github.com/wortkrieg/streamdeck-onairclock/blob/main/README.md
 
 ![Preview ](https://github.com/wortkrieg/streamdeck-onairclock/raw/main/preview.gif)
+##Status
+Version 1.2.1 is fully functional with OpenDeck. 
 
 ## Description (from GitHub)
 A versatile and configurable broadcast-inspired on air clock for Elgato Stream Deck.
@@ -13,7 +16,7 @@ A versatile and configurable broadcast-inspired on air clock for Elgato Stream D
 *  Set the watch to display date (format can be configured) and/or seconds or just hh:mm.
 
 ## Notes
-Version 1.2.1 is fully functional with OpenDeck. Confirmed as running on Elgato Stream Deck MK. 2 using Linux Mint 22.1 as of 2025-03-24.
+Confirmed as running on Elgato Stream Deck MK. 2 using Linux Mint 22.1 as of 2025-03-24.
 Plugin works out of the box and is available from the Plugin Menu in OpenDeck.
 
 ## Plugin details
