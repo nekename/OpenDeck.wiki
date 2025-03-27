@@ -6,7 +6,8 @@ _Support Email: (From Elgato Marketplace) - hello@mgte.de_
 _Github Readme:_ https://github.com/wortkrieg/streamdeck-onairclock/blob/main/README.md
 
 ![Preview ](https://github.com/wortkrieg/streamdeck-onairclock/raw/main/preview.gif)
-##Status
+
+##Status 
 Version 1.2.1 is fully functional with OpenDeck. 
 
 ## Description (from GitHub)
