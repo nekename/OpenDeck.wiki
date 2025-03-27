@@ -7,7 +7,7 @@ _Github Readme:_ https://github.com/wortkrieg/streamdeck-onairclock/blob/main/RE
 
 ![Preview ](https://github.com/wortkrieg/streamdeck-onairclock/raw/main/preview.gif)
 
-##Status 
+## Status 
 Version 1.2.1 is fully functional with OpenDeck. 
 
 ## Description (from GitHub)
