@@ -1,7 +1,10 @@
 ### Status
 
-Version 2.1 of the CPU plugin by Elgato is partially functional with OpenDeck on Linux under Wine, as of 2025-04-07.
-The plugin constantly reports a value of 5% utilisation (likely due to Wine providing this stub instead of a real value), and pressing a key that the CPU action is assigned to opens the Wine task manager, not a native system one.
+The CPU plugin by Elgato is partially functional with OpenDeck on Linux under Wine, as of 2025-04-07.
+
+The plugin constantly reports a value of 5% utilisation (likely due to Wine providing this stub instead of a real value).
+
+Pressing a key that the CPU action is assigned to (on plugin versions 1.3 and newer, available from the Elgato App Store Archive within OpenDeck or from the Elgato Marketplace) opens the Wine task manager, not a native system one.
 
 ### Notes
 
