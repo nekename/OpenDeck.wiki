@@ -1,6 +1,6 @@
 ### Status
 
-Version 1.4.1 of the Counter plugin by Elgato is fully functional with OpenDeck using browser technologies as of 2025-03-29.
+Version 1.4.1 of the Counter plugin by Elgato is fully functional with OpenDeck using browser technologies as of 2025-04-07.
 
 ### Plugin details
 
