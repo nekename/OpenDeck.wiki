@@ -9,4 +9,5 @@ Fixes were added in OpenDeck v2.4.3 to support this plugin due to unfriendliness
 ## Plugin details
 
 - Source code URL: https://github.com/theca11/multi-obs-controller
+- OpenAction Marketplace plugin page: https://marketplace.rivul.us/plugin/dev.theca11.multiobs
 - Elgato Marketplace plugin page: https://marketplace.elgato.com/product/multi-obs-controller-6926228a-2efa-4fb9-849a-3f7d9ad86a9b
