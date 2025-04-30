@@ -9,4 +9,5 @@ Pressing a key that the CPU action is assigned to (on plugin versions 1.3 and ne
 ## Plugin details
 
 - Source code URL: https://github.com/elgatosf/streamdeck-cpu
+- OpenAction Marketplace plugin page: https://marketplace.rivul.us/plugin/com.elgato.cpu
 - Elgato Marketplace plugin page: https://marketplace.elgato.com/product/cpu-58f3a1f4-dd4d-43bb-9b79-ec95700568a4
