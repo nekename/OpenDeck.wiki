@@ -1,6 +1,6 @@
 ## Status
 
-Version 1.2.1 of the On-Air Clock plugin is fully functional with OpenDeck using browser technologies, as of 2025-03-24. 
+Version 1.2.1 of the On Air Clock plugin is fully functional with OpenDeck using browser technologies, as of 2025-03-24. 
 
 ## Plugin details
 
