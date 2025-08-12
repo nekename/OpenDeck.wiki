@@ -1,8 +1,8 @@
 ## Status
 
-Version 1.0.0 of the SAMMI Stream Deck Extension by Landiie appears to be fully functional as of 2025-06-07.
+Version 1.0.0 of the SAMMI Stream Deck Extension by Landiie is fully functional with OpenDeck as of 2025-06-07.
 
-Note that Windows-style path names must be used in the Icon field.
+Note that Windows-style paths must be used in the Icon field.
 
 ## Plugin details
 
