@@ -1,6 +1,6 @@
 ## Status
 
-Version 1.2.1 of the Stocks plugin by exension is **non-functional** with OpenDeck under Wine, as of 2025-04-07. It is recommended to use the [Tickertap](https://github.com/nekename/OpenDeck/wiki/Tickertap-by-Matextrem) plugin as a replacement.
+Version 1.2.1 of the Stocks plugin by exension is **non-functional** with OpenDeck under Wine, as of 2026-02-06. It is recommended to use the [Tickertap](https://github.com/nekename/OpenDeck/wiki/Tickertap-by-Matextrem) plugin as a replacement.
 
 ## Notes
 
